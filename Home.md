@@ -1,1 +1,4 @@
-Witaj w wiki wtyczki FakeCommentsHider!
+Witaj w wiki FakeCommentsHider!
+
+Artykuły:
+ - [instrukcja instalacji](https://github.com/Wruczek/FakeCommentsHider/wiki/Instalacja)
