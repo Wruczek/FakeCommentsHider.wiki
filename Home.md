@@ -1,1 +1,1 @@
-Welcome to the FakeCommentsHider wiki!
+Witaj w wiki wtyczki FakeCommentsHider!
