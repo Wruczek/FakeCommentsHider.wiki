@@ -2,7 +2,7 @@
 
 1. Ściągnij kod wtyczki [tutaj](https://github.com/Wruczek/FakeCommentsHider/archive/master.zip)
 
-2. Otwórz archiwum, wypakuj folder src (pamiętaj aby rozpakować folder z zawartością, nie zawartość tego folderu)
+2. Otwórz archiwum, wypakuj folder src (pamiętaj aby rozpakować cały folder)
 
 3. Przejdź do strony ze wtyczkami. Możesz to zrobić na dwa sposoby:
   - Otwórz nową kartę i w pasku adresu wpisz chrome://extensions
