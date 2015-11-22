@@ -1,1 +1,1 @@
-[Strona główna wiki](https://github.com/Wruczek/FakeCommentsHider/wiki) • [Zgłaszanie błędów, pytania, propozycje](https://github.com/Wruczek/FakeCommentsHider/issues) • Kontakt z twórcą: wruczekcsgo MAŁPA gmail KROPKA com
+[Strona główna wiki](https://github.com/Wruczek/FakeCommentsHider/wiki) • [Zgłaszanie błędów, pytania, propozycje](https://github.com/Wruczek/FakeCommentsHider/issues) • Kontakt z twórcą: wruczekk MAŁPA gmail KROPKA com
